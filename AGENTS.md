@@ -2,6 +2,13 @@
 
 This standalone public repo is for marketing and email automation tools for Black Pond Brews LLC, a brewery in Danielson, Connecticut. Civic AI Club students at Pomfret School build the project; discovery is complete, but Phase 1 has not been chosen.
 
+## Status (as of December 11, 2026)
+
+- **Shipped:** nothing yet. Discovery is complete and this repo is a scaffold.
+- **Open:** Phase 1 has not been chosen and no developers are assigned. No stack is chosen.
+- **Next:** choose Phase 1 with Cayden using the private running doc, then assign a team.
+- **Waiting on:** club leadership to choose Phase 1 and assign the team.
+
 ## Beginner quick start
 
 Full guide: https://github.com/CivicAIClub/docs/blob/main/developer-onboarding.md
