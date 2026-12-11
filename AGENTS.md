@@ -4,6 +4,7 @@ This standalone public repo is for marketing and email automation tools for Blac
 
 ## Status (as of December 11, 2026)
 
+- **Activity:** not active right now, but it may be soon.
 - **Shipped:** nothing yet. Discovery is complete and this repo is a scaffold.
 - **Open:** Phase 1 has not been chosen and no developers are assigned. No stack is chosen.
 - **Next:** choose Phase 1 with Cayden using the private running doc, then assign a team.
